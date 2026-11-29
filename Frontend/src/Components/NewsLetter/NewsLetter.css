@@ -1,0 +1,165 @@
+.newsletter{
+    width:100%;
+    height:50vh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content: center;
+    margin:auto;
+    padding: 0px 140px;
+    margin-bottom:150px;
+    background: linear-gradient(180deg, #fde1ff 0%, #e1ffea22 60%);
+    gap:30px;
+}
+.newsletter h1{
+    color:#454545;
+    font-size:55px;
+    font-weight:600;
+}
+.newsletter p{
+    color:#454545;
+    font-size: 20px;
+
+}
+.newsletter div{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    background:white;
+    width:700px;
+    height:50px;
+    border-radius:80px;
+    border: 1px solid #e3e3e3;
+}
+.newsletter input{
+    width:500px;
+    margin-left:30px;
+    border:none;
+    outline:none;
+    color:#616161;
+    font-size:16px;
+}
+.newsletter div button{
+    width:200px;
+    height:50px;
+    border-radius:80px;
+    background:black;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
+
+
+/* Tablet Responsive */
+@media (max-width: 1024px) {
+    .newsletter {
+        height: auto;
+        padding: 60px 40px;
+        margin-bottom: 100px;
+        gap: 25px;
+        box-sizing: border-box;
+    }
+
+    .newsletter h1 {
+        font-size: 42px;
+        text-align: center;
+    }
+
+    .newsletter p {
+        font-size: 18px;
+        text-align: center;
+    }
+
+    .newsletter div {
+        width: 600px;
+        max-width: 100%;
+    }
+
+    .newsletter input {
+        width: 70%;
+        min-width: 0;
+        margin-left: 20px;
+    }
+
+    .newsletter div button {
+        width: 180px;
+        font-size: 14px;
+    }
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .newsletter {
+        height: auto;
+        padding: 50px 25px;
+        margin-bottom: 70px;
+        gap: 20px;
+        box-sizing: border-box;
+    }
+
+    .newsletter h1 {
+        font-size: 32px;
+        text-align: center;
+    }
+
+    .newsletter p {
+        font-size: 16px;
+        text-align: center;
+    }
+
+    .newsletter div {
+        width: 100%;
+        max-width: 500px;
+        height: 45px;
+    }
+
+    .newsletter input {
+        width: 65%;
+        margin-left: 15px;
+        font-size: 14px;
+    }
+
+    .newsletter div button {
+        width: 35%;
+        height: 45px;
+        font-size: 13px;
+    }
+}
+
+/* Small Mobile Responsive */
+@media (max-width: 480px) {
+    .newsletter {
+        padding: 35px 15px;
+        margin-bottom: 50px;
+        gap: 15px;
+    }
+
+    .newsletter h1 {
+        font-size: 25px;
+        line-height: 1.3;
+    }
+
+    .newsletter p {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    .newsletter div {
+        width: 100%;
+        height: 42px;
+        border-radius: 30px;
+    }
+
+    .newsletter input {
+        width: 60%;
+        margin-left: 12px;
+        font-size: 12px;
+    }
+
+    .newsletter div button {
+        width: 40%;
+        height: 42px;
+        font-size: 11px;
+        border-radius: 30px;
+    }
+}

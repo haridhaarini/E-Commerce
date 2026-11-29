@@ -1,0 +1,48 @@
+.bredcrums{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #5e5e5e;
+    font-size: 16px;
+    font-weight: 600;
+    justify-content: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    text-transform: capitalize;
+}
+
+
+/* Tablet Responsive */
+@media (max-width: 1024px) {
+    .bredcrums {
+        font-size: 14px;
+        gap: 6px;
+        margin-top: 25px;
+        margin-bottom: 25px;
+        padding: 0 20px;
+    }
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .bredcrums {
+        font-size: 12px;
+        gap: 5px;
+        margin-top: 20px;
+        margin-bottom: 20px;
+        padding: 0 15px;
+        flex-wrap: wrap;
+    }
+}
+
+/* Small Mobile Responsive */
+@media (max-width: 480px) {
+    .bredcrums {
+        font-size: 10px;
+        gap: 4px;
+        margin-top: 15px;
+        margin-bottom: 15px;
+        padding: 0 10px;
+        justify-content: flex-start;
+    }
+}

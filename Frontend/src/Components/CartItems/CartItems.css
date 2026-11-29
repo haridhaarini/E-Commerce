@@ -1,0 +1,262 @@
+.cartitems{
+    margin: 50px 70px;
+}
+.cartitems hr{
+    height: 3px;
+    background: #e2e2e2;
+    border: 0;
+}
+.cartitems-format-main{
+    display: grid;
+    grid-template-columns: 0.5fr 2fr 1fr 1fr 1fr 1fr;
+    align-items: center;
+    gap: 30px;
+    padding: 10px 0px;
+    color: #454545;
+    font-size: 18px;
+    font-weight: 600;
+}
+.cartitems-format{
+    font-size: 15px;
+    font-weight: 500;
+}
+.carticon-product-icon{
+    height: 50px;
+}
+.cartitems-remove-icon{
+    width: 15px;
+    margin: 0px 30px;
+    cursor: pointer;
+}
+.cartitems-quantity{
+height: 40px;
+width: 100px;
+}
+.cartitems-down{
+    display: flex;
+    margin: 70px 0px;
+}
+.cartitems-total{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    margin-right: 200px;
+    gap: 30px;
+}
+.cartitems-total-item{
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 0px;
+}
+
+.cartitems-total button{
+    width: 250px;
+    height: 50px;
+    outline: none;
+    border: none;
+    background: #ff5a5a;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.cartitems-promocode{
+    flex: 1;
+    font-size: 16px;
+    font-weight: 500;
+
+}
+.cartitems-promocode p{
+    color: #555;
+}
+.cartitems-promobox{
+    width: 300px;
+    margin-top: 15px;
+    padding-left: 20px;
+    height: 50px;
+    background: #eaeaea;
+}
+.cartitems-promobox input{
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 16px;
+    width: 300px;
+    height: 50px;
+}
+
+.cartitems-promobox button{
+    width: 260px;
+    height: 50px;
+    font-size: 16px;
+    background: black;
+    color: white;
+    cursor: pointer;
+}
+
+
+/* Tablet Responsive */
+@media (max-width: 1024px) {
+    .cartitems {
+        margin: 40px 30px;
+    }
+
+    .cartitems-format-main {
+        grid-template-columns: 0.5fr 2fr 1fr 1fr 1fr 1fr;
+        gap: 15px;
+        font-size: 15px;
+    }
+
+    .cartitems-format {
+        font-size: 13px;
+    }
+
+    .cartitems-remove-icon {
+        margin: 0 10px;
+    }
+
+    .cartitems-total {
+        margin-right: 60px;
+    }
+
+    .cartitems-promobox {
+        width: 250px;
+    }
+
+    .cartitems-promobox input {
+        width: 220px;
+    }
+
+    .cartitems-promobox button {
+        width: 220px;
+    }
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .cartitems {
+        margin: 30px 15px;
+    }
+
+    .cartitems-format-main {
+        grid-template-columns: 0.5fr 1.5fr 1fr 1fr 1fr 0.5fr;
+        gap: 8px;
+        font-size: 12px;
+    }
+
+    .cartitems-format {
+        font-size: 11px;
+    }
+
+    .carticon-product-icon {
+        height: 35px;
+    }
+
+    .cartitems-remove-icon {
+        width: 12px;
+        margin: 0 5px;
+    }
+
+    .cartitems-quantity {
+        height: 30px;
+        width: 45px;
+    }
+
+    .cartitems-down {
+        flex-direction: column;
+        gap: 40px;
+        margin: 40px 0;
+    }
+
+    .cartitems-total {
+        margin-right: 0;
+        gap: 20px;
+    }
+
+    .cartitems-total button {
+        width: 100%;
+        max-width: 250px;
+    }
+
+    .cartitems-promocode {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    .cartitems-promobox {
+        width: 100%;
+        box-sizing: border-box;
+        padding-left: 10px;
+        display: flex;
+        align-items: center;
+    }
+
+    .cartitems-promobox input {
+        width: 60%;
+        min-width: 0;
+        font-size: 13px;
+    }
+
+    .cartitems-promobox button {
+        width: 40%;
+        height: 50px;
+        font-size: 13px;
+    }
+}
+
+/* Small Mobile Responsive */
+@media (max-width: 480px) {
+    .cartitems {
+        margin: 20px 10px;
+    }
+
+    .cartitems-format-main {
+        grid-template-columns: 30px minmax(65px, 1.5fr) 0.8fr 0.8fr 0.8fr 20px;
+        gap: 5px;
+        font-size: 10px;
+    }
+
+    .cartitems-format {
+        font-size: 10px;
+    }
+
+    .carticon-product-icon {
+        height: 28px;
+        max-width: 30px;
+        object-fit: contain;
+    }
+
+    .cartitems-remove-icon {
+        width: 10px;
+        margin: 0;
+    }
+
+    .cartitems-quantity {
+        width: 35px;
+        height: 25px;
+    }
+
+    .cartitems-total-item {
+        padding: 10px 0;
+        font-size: 14px;
+    }
+
+    .cartitems-total button {
+        height: 45px;
+        font-size: 14px;
+    }
+
+    .cartitems-promobox {
+        height: 45px;
+    }
+
+    .cartitems-promobox input {
+        height: 45px;
+        font-size: 11px;
+    }
+
+    .cartitems-promobox button {
+        height: 45px;
+        font-size: 11px;
+    }
+}
